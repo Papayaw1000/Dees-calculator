@@ -1,0 +1,11 @@
+
+{
+  "name": "Dee's Calculator",
+  "short_name": "Dee's Calc",
+  "description": "A simple purple calculator app",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1eaff",
+  "theme_color": "#6a0dad"
+}
